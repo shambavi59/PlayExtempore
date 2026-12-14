@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+*.local.env
+
+# Databases & Uploads
+*.db
+*.sqlite3
+backend/uploads/
+*.wav
+*.m4a
+*.mp3
+
+# ML Data & Large Artifacts
+ml-pipeline/data/raw/*
+ml-pipeline/data/processed/*
+!ml-pipeline/data/raw/.gitkeep
+!ml-pipeline/data/processed/.gitkeep
+*.pt
+*.bin
+*.onnx
+
+# Android / Gradle
+android-app/.gradle/
+android-app/build/
+android-app/*/build/
+android-app/local.properties
+android-app/.idea/
+*.apk
+*.aab
+*.iml
+
+# macOS
+.DS_Store

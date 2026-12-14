@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "If you could wake up tomorrow with a new skill, what would it be and why?",
+    "category": "Imagination",
+    "difficulty": "easy",
+    "prompt_hint": "Think about how it would change your daily life or career."
+  },
+  {
+    "id": 2,
+    "title": "Should smartphones be banned in college classrooms?",
+    "category": "Opinion",
+    "difficulty": "medium",
+    "prompt_hint": "Consider both distractions and learning tools."
+  },
+  {
+    "id": 3,
+    "title": "Describe a small mistake that taught you a big lesson.",
+    "category": "Storytelling",
+    "difficulty": "easy",
+    "prompt_hint": "Explain what happened, how you felt, and what changed afterward."
+  },
+  {
+    "id": 4,
+    "title": "Will AI assistants make people more creative or more dependent?",
+    "category": "Technology",
+    "difficulty": "hard",
+    "prompt_hint": "Give one concrete example to support your view."
+  },
+  {
+    "id": 5,
+    "title": "Pitch your favorite hobby to someone who has never tried it.",
+    "category": "Persuasion",
+    "difficulty": "medium",
+    "prompt_hint": "Focus on why beginners enjoy it."
+  },
+  {
+    "id": 6,
+    "title": "What makes a city enjoyable to live in?",
+    "category": "Daily Life",
+    "difficulty": "easy",
+    "prompt_hint": "Mention transport, green spaces, or community."
+  }
+]
